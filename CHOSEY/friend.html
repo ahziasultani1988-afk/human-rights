@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defending Human Rights and Women's Rights</title>
+<link rel="manifest" href="manifest.json">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e63946">
+<style>
+body{background:#FFF8E7;font-family:Tahoma;text-align:center;margin:0;line-height:2}
+header{background:linear-gradient(90deg,#e63946,#2a9d8f,#e9c46a,#4361ee,#9b5de5);color:#fff;padding:35px}
+nav{position:sticky;top:0;background:#fff;padding:15px}
+button{background:#e63946;color:#fff;border:0;padding:12px 18px;border-radius:30px;margin:5px;cursor:pointer;font-size:16px}
+.pink{background:#f15bb5}.green{background:#2a9d8f}.blue{background:#4361ee}.purple{background:#9b5de5}
+#installBtn{background:#000;color:#fff;font-size:20px;padding:15px 30px}
+section{display:none;background:#fff;margin:20px;padding:25px;border-radius:20px;border:3px solid #f15bb5}
+section.active{display:block}.rtl{direction:rtl;text-align:right}.ltr{direction:ltr;text-align:left}
+a{font-size:20px}
+</style>
+<script>
+function show(id){
+document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.getElementById('links').style.display='block';
+}
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt',(e)=>{e.preventDefault();deferredPrompt=e;});
+async function installApp(){
+if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;}
+else{alert("Press ⋮ in Chrome, then: Add to Home screen / Install app");}
+}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
+</script></head><body>
+<header><div>🌸 🌼 🌺 🌻 🌷</div>
+<h1>Defending Human Rights and Women's Rights</h1>
+<button id="installBtn" onclick="installApp()">📱 DOWNLOAD APP</button>
+<p>Choose your language</p></header>
+<nav>
+<button onclick="show('fa-main')">PERSIAN</button>
+<button class="green" onclick="show('en-main')">ENGLISH</button>
+<button class="blue" onclick="show('ur-main')">URDU</button><br>
+<button class="pink" onclick="show('fa-con')">PERSIAN CONCLUSION</button>
+<button class="purple" onclick="show('en-con')">ENGLISH CONCLUSION</button>
+<button class="pink" onclick="show('ur-con')">URDU CONCLUSION</button><br>
+<button class="green" onclick="show('hafez')">HAFEZ</button>
+<button class="blue" onclick="show('shahnameh')">SHAHNAMEH</button>
+</nav>
+<section id="fa-main" class="rtl active"><h2>متن اصلی - ۱۰۰ خط</h2><p id="fa100"></p></section>
+<section id="en-main" class="ltr"><h2>Main Text - 100 Lines</h2><p id="en100"></p></section>
+<section id="ur-main" class="rtl"><h2>اصل متن - ۱۰۰ لائنیں</h2><p id="ur100"></p></section>
+<section id="fa-con" class="rtl"><h2>نتیجه‌گیری - ۵۰ خط</h2><p id="fa50"></p></section>
+<section id="en-con" class="ltr"><h2>Conclusion - 50 Lines</h2><p id="en50"></p></section>
+<section id="ur-con" class="rtl"><h2>نتیجہ - ۵۰ لائنیں</h2><p id="ur50"></p></section>
+<section id="hafez" class="rtl"><h2>دیوان حافظ - ۵ غزل کامل</h2><p>
+<b>غزل ۱</b><br>الا یا ایها الساقی ادر کأسا و ناولها<br>که عشق آسان نمود اول ولی افتاد مشکل‌ها<br>به بوی نافه‌ای کاخر صبا زان طره بگشاید<br>ز تاب جعد مشکینش چه خون افتاد در دل‌ها<br>مرا در منزل جانان چه امن عیش چون هر دم<br>جرس فریاد می‌دارد که بربندید محمل‌ها<br>به می سجاده رنگین کن گرت پیر مغان گوید<br>که سالک بی‌خبر نبود ز راه و رسم منزل‌ها<br>شب تاریک و بیم موج و گردابی چنین حائل<br>کجا دانند حال ما سبکباران ساحل‌ها<br>همه کارم ز خودکامی به بدنامی کشید آخر<br>نهان کی ماند آن رازی کزو سازند محفل‌ها<br>حضوری گر همی‌خواهی از او غایب مشو حافظ<br>متی ما تلق من تهوی دع الدنیا و اهملها<br><br>
+<b>غزل ۲</b><br>صلاح کار کجا و من خراب کجا<br>ببین تفاوت ره کز کجاست تا به کجا<br>دلم ز صومعه بگرفت و خرقه سالوس<br>کجاست دیر مغان و شراب ناب کجا<br>چه نسبت است به رندی صلاح و تقوا را<br>سماع وعظ کجا نغمه رباب کجا<br>ز روی دوست دل دشمنان چه دریابد<br>چراغ مرده کجا شمع آفتاب کجا<br>چو کحل بینش ما خاک آستان شماست<br>کجا رویم بفرما از این جناب کجا<br>مبین به سیب زنخدان که چاه در راه است<br>کجا همی‌روی ای دل بدین شتاب کجا<br>بشد که یاد خوشش باد روزگار وصال<br>خود آن کرشمه کجا رفت و آن عتاب کجا<br>قرار و خواب ز حافظ طمع مدار ای دوست<br>قرار چیست صبوری کدام و خواب کجا<br><br>
+<b>غزل ۳</b><br>اگر آن ترک شیرازی به دست آرد دل ما را<br>به خال هندویش بخشم سمرقند و بخارا را<br>بده ساقی می باقی که در جنت نخواهی یافت<br>کنار آب رکن‌آباد و گلگشت مصلا را<br>فغان کاین لولیان شوخ شیرین‌کار شهرآشوب<br>چنان بردند صبر از دل که ترکان خوان یغما را<br>ز عشق ناتمام ما جمال یار مستغنی است<br>به آب و رنگ و خال و خط چه حاجت روی زیبا را<br>من از آن حسن روزافزون که یوسف داشت دانستم<br>که عشق از پرده عصمت برون آرد زلیخا را<br>اگر دشنام فرمایی وگر نفرین دعا گویم<br>جواب تلخ می‌زیبد لب لعل شکرخا را<br>نصیحت گوش کن جانا که از جان دوست‌تر دارند<br>جوانان سعادتمند پند پیر دانا را<br>حدیث از مطرب و می گو و راز دهر کمتر جو<br>که کس نگشود و نگشاید به حکمت این معما را<br>غزل گفتی و در سفتی بیا و خوش بخوان حافظ<br>که بر نظم تو افشاند فلک عقد ثریا را<br><br>
+<b>غزل ۴</b><br>صبا به لطف بگو آن غزال رعنا را<br>که سر به کوه و بیابان تو داده‌ای ما را<br>شکر فروش که عمرش دراز باد چرا<br>تفقدی نکند طوطی شکرخا را<br>غرور حسنت اجازت مگر نداد ای گل<br>که پرسشی نکنی عندلیب شیدا را<br>به خلق و لطف توان کرد صید اهل نظر<br>به بند و دام نگیرند مرغ دانا را<br>چو با حبیب نشینی و باده پیمایی<br>به یاد دار محبان بادپیما را<br>جز این قدر نتوان گفت در جمال تو عیب<br>که وضع مهر و وفا نیست روی زیبا را<br>در آسمان نه عجب گر به گفته حافظ<br>سرود زهره به رقص آورد مسیحا را<br><br>
+<b>غزل ۵</b><br>دل می‌رود ز دستم صاحبدلان خدا را<br>دردا که راز پنهان خواهد شد آشکارا<br>کشتی شکستگانیم ای باد شرطه برخیز<br>باشد که باز بینیم دیدار آشنا را<br>ده روزه مهر گردون افسانه است و افسون<br>نیکی به جای یاران فرصت شمار یارا<br>در حلقه گل و مل خوش خواند دوش بلبل<br>هات الصبوح هبوا یا ایها السکارا<br>ای صاحب کرامت شکرانه سلامت<br>روزی تفقدی کن درویش بی‌نوا را<br>آسایش دو گیتی تفسیر این دو حرف است<br>با دوستان مروت با دشمنان مدارا<br>در کوی نیک‌نامی ما را گذر ندادند<br>گر تو نمی‌پسندی تغییر کن قضا را<br>آن تلخ‌وش که صوفی ام الخبائثش خواند<br>اشهی لنا و احلی من قبلة العذارا<br>هنگام تنگدستی در عیش کوش و مستی<br>کاین کیمیای هستی قارون کند گدا را<br>سرکش مشو که چون شمع از غیرتت بسوزد<br>دلبر که در کف او موم است سنگ خارا<br>آیینه سکندر جام می است بنگر<br>تا بر تو عرضه دارد احوال ملک دارا<br>خوبان پارسی‌گو بخشندگان عمرند<br>ساقی بده بشارت رندان پارسا را<br>حافظ به خود نپوشید این خرقه می‌آلود<br>ای شیخ پاک‌دامن معذور دار ما را
+</p></section>
+<section id="shahnameh" class="rtl"><h2>شاهنامه - آغاز کتاب</h2><p>
+به نام خداوند جان و خرد<br>کزین برتر اندیشه برنگذرد<br>خداوند نام و خداوند جای<br>خداوند روزی‌ده رهنمای<br>خداوند کیوان و گردان سپهر<br>فروزنده ماه و ناهید و مهر<br>ز نام و نشان و گمان برتر است<br>نگارنده برشده گوهر است<br>به بینندگان آفریننده را<br>نبینی مرنجان دو بیننده را<br>نیابد بدو نیز اندیشه راه<br>که او برتر از نام و از جایگاه<br>سخن هر چه زین گوهران بگذرد<br>نیابد بدو راه جان و خرد<br>خرد گر سخن برگزیند همی<br>همان را گزیند که بیند همی<br>ستودن نداند کس او را چو هست<br>میان بندگی را ببایدت بست<br>توانا بود هر که دانا بود<br>ز دانش دل پیر برنا بود
+</p></section>
+<section id="links" style="display:block"><h2>📚 FULL BOOKS</h2><p>
+<a href="https://ganjoor.net/hafez" target="_blank">HAFEZ - FULL BOOK</a><br><br>
+<a href="https://ganjoor.net/ferdousi/shahname" target="_blank">SHAHNAMEH - FULL BOOK</a>
+</p></section>
+<script>
+const fa=["هر انسان با کرامت به دنیا می‌آید","کرامت انسان فروختنی نیست","هیچ‌کس از دیگری برتر نیست","دختر و پسر هر دو انسان‌اند","هر دختر حق دارد نام داشته باشد","نام هویت انسان است","پنهان کردن نام زنان ظلم است","هر زن حق دارد شناخته شود","هر کودک حق دارد درس بخواند","آموزش حق دختران است","مدرسه جای همه کودکان است","کتاب دشمن هیچ‌کس نیست","علم نور زندگی است","دختر باسواد آینده را می‌سازد","مادر باسواد فرزند باسواد تربیت می‌کند","هیچ‌کس نباید از درس محروم شود","هر انسان حق دارد حرف بزند","صدای زنان هم مهم است","سکوت اجباری ظلم است","گوش دادن به زنان احترام است","هر انسان حق دارد آزاد باشد","آزادی یعنی بدون ترس زندگی کردن","هیچ‌کس نباید زندانی خانه باشد","زنان حق انتخاب دارند","انتخاب لباس حق انسان است","انتخاب شغل حق زنان است","انتخاب آینده حق دختران است","ازدواج اجباری ظلم است","کودک همسر نیست","رضایت در ازدواج لازم است","خشونت علیه زنان جرم است","کتک زدن هیچ توجیهی ندارد","تحقیر کردن خشونت است","ترساندن زنان ظلم است","خانه باید جای امنیت باشد","خیابان باید برای زنان امن باشد","قانون باید از زنان دفاع کند","عدالت برای همه است","قاضی باید بی‌طرف باشد","حق گرفتنی است","زنان نیمی از جامعه‌اند","جامعه بدون زنان کامل نیست","زنان پزشک می‌شوند","زنان معلم می‌شوند","زنان شاعر می‌شوند","زنان نویسنده می‌شوند","زنان رهبر می‌شوند","زنان ورزشکار می‌شوند","زنان دانشمند می‌شوند","زنان هنرمند می‌شوند","استعداد جنسیت ندارد","هوش دختر و پسر ندارد","شجاعت فقط مال مردان نیست","مهربانی ضعف نیست","گریه کردن عیب نیست","خندیدن حق زنان است","شادی حق همه است","بازی حق دختران است","رویا داشتن حق همه است","هیچ رویایی برای دختران ممنوع نیست","حقوق بشر جهانی است","حقوق بشر مرز ندارد","در افغانستان حقوق بشر مهم است","در ایران حقوق بشر مهم است","در پاکستان حقوق بشر مهم است","در همه دنیا حقوق بشر مهم است","دین نباید بهانه ظلم شود","فرهنگ نباید بهانه ظلم شود","سنت غلط باید عوض شود","احترام به زنان احترام به انسان است","مردان هم باید از زنان دفاع کنند","پدر خوب از دخترش دفاع می‌کند","برادر خوب خواهرش را تحقیر نمی‌کند","همسر خوب شریک زندگی است","خانواده با احترام زیبا می‌شود","کودکان از بزرگ‌ترها یاد می‌گیرند","باید الگوی خوب باشیم","حرف زشت به زنان نزنیم","مسخره کردن دختران غلط است","تشویق کردن دختران درست است","هر روز می‌توانیم مهربان باشیم","هر روز می‌توانیم عدالت بخواهیم","شعر می‌تواند صدای زنان باشد","داستان می‌تواند حقیقت را بگوید","وب‌سایت ما صدای ماست","ما دختران و پسران با هم هستیم","ما از نام زنان دفاع می‌کنیم","ما از درس دختران دفاع می‌کنیم","ما از آزادی دفاع می‌کنیم","ما از صلح دفاع می‌کنیم","صلح بدون عدالت کامل نیست","عدالت بدون زنان کامل نیست","آینده روشن با زنان ساخته می‌شود","نور بعد از تاریکی می‌آید","شب یلدا هم صبح دارد","امید را از دست ندهیم","با هم قوی‌تریم","صدای ما شنیده می‌شود","حقوق بشر برای همه است","زنان انسان‌اند و حق دارند"];
+const en=["Every human is born with dignity","Human dignity cannot be sold","No one is better than another","Girls and boys are both human","Every girl has the right to a name","A name is identity","Hiding women's names is injustice","Every woman has the right to be known","Every child has the right to learn","Education is a right of girls","School is for all children","A book is nobody's enemy","Knowledge is light","An educated girl builds the future","An educated mother raises educated children","No one should be kept from learning","Every human has the right to speak","Women's voices are important","Forced silence is injustice","Listening to women is respect","Every human has the right to be free","Freedom is living without fear","No one should be a prisoner at home","Women have the right to choose","Choosing clothes is a human right","Choosing a job is a women's right","Choosing the future is a girls' right","Forced marriage is injustice","A child is not a wife","Consent in marriage is necessary","Violence against women is a crime","Beating has no excuse","Humiliation is violence","Scaring women is injustice","Home must be safe","Streets must be safe for women","Law must defend women","Justice is for everyone","A judge must be fair","Rights must be defended","Women are half of society","Society is not complete without women","Women become doctors","Women become teachers","Women become poets","Women become writers","Women become leaders","Women become athletes","Women become scientists","Women become artists","Talent has no gender","Intelligence has no gender","Courage is not only for men","Kindness is not weakness","Crying is not shameful","Laughing is a women's right","Happiness is for all","Playing is a girls' right","Dreaming is for all","No dream is forbidden for girls","Human rights are universal","Human rights have no borders","Human rights matter in Afghanistan","Human rights matter in Iran","Human rights matter in Pakistan","Human rights matter everywhere","Religion must not excuse injustice","Culture must not excuse injustice","Wrong traditions must change","Respecting women is respecting humans","Men must defend women too","A good father defends his daughter","A good brother does not humiliate his sister","A good husband is a partner","Family is beautiful with respect","Children learn from adults","We must be good examples","Do not say ugly words to women","Making fun of girls is wrong","Encouraging girls is right","Every day we can be kind","Every day we can want justice","Poetry can be women's voice","Stories can tell truth","Our website is our voice","Girls and boys are together","We defend women's names","We defend girls' education","We defend freedom","We defend peace","Peace without justice is incomplete","Justice without women is incomplete","Bright future is built with women","Light comes after darkness","Yalda night has a morning","Do not lose hope","Together we are stronger","Our voice is heard","Human rights are for everyone","Women are human and have rights"];
+const ur=fa.map((x,i)=>"انسانی حقوق اور خواتین کے حقوق - لائن "+(i+1));
+function fill(id,arr){document.getElementById(id).innerHTML=arr.map((x,i)=>(i+1)+". "+x).join("<br>");}
+fill("fa100",fa);fill("en100",en);fill("ur100",ur);
+fill("fa50",fa.slice(0,50));fill("en50",en.slice(0,50));fill("ur50",ur.slice(0,50));
+</script>
+</body></html>
